@@ -1,5 +1,5 @@
-Esto es un sidebar
+# Header
 
-### opcion 1
-### opcion 2
-### opcion 3
+### Body
+
+# Footer
